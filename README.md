@@ -25,7 +25,7 @@ Seguimos las pistas del reverso y probamos el panel con Arduino, sin bibliotecas
 
 <img width="1340" height="1210" alt="image" src="https://github.com/user-attachments/assets/e6e8a2d1-1628-48d3-9bf9-241f3db4641e" />
 
-Mirando el frente, con el conector blanco abajo contá desde el botón K3 hacia el borde inferior.
+Mirando el frente, con el conector blanco abajo contar desde el botón K3 hacia afuera.
 
 | Cable | Señal | Arduino | Función |
 |---|---|---|---|
