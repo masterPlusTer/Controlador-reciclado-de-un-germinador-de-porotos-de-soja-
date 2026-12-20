@@ -2,7 +2,7 @@
 ## El germinador de porotos de soja
 <img width="165" height="165" alt="image" src="https://github.com/user-attachments/assets/22dd8f61-7af3-47b7-9937-1025f7d7f7cd" />
 
-Estaba tirado en casa y me dio por abrirlo a ver si se podia recuperar algo
+Estaba tirado en casa y me dio por abrirlo a ver si se podia recuperar algo.
 
 
 ## Panel recuperado XIAO-DYJ_003 · TM1628A
@@ -57,3 +57,12 @@ Para leer las teclas enviamos `0x42` y recibimos cinco bytes. Los índices empie
 
 - Mostrar `123` para comprobar las direcciones propuestas de izquierda a derecha (`4, 2, 0`) y probar los cuatro LED por separado en la dirección `6`.
 - Localizar los puntos decimales. Se vieron al arrancar con toda la memoria en `0xFF`, pero no aparecieron en ninguno de los diez pasos individuales.
+
+
+## sobre el germinador
+
+
+Este aparato ha sigo muy popular hace algunos años, por lo cual no serìa raro encontrarlo por ahi en algùn local de venta de segunda mano similar, y ahora ya sabemos que cuenta con un controlador con display y botones perfectamente funcional y facil de adaptar a cualquier proyecto de electronica. 
+
+
+
