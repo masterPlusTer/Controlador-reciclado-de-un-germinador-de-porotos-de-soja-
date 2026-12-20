@@ -1,10 +1,28 @@
+
+He aqui el germinador de porotos de soja:
+
+<img width="165" height="165" alt="image" src="https://github.com/user-attachments/assets/22dd8f61-7af3-47b7-9937-1025f7d7f7cd" />
+
+lo ten[ia tirado en casa y me dio por abrirlo a ver si se podia recuperar algo
+
+
 Panel recuperado XIAO-DYJ_003 · TM1628A
 
-Recuperamos esta placa para reutilizarla como panel de la incubadora. Tiene tres dígitos de siete segmentos con puntos decimales, cuatro LED rojos y cuatro pulsadores. La placa lleva las inscripciones XIAO-DYJ_003 y 20171020 V1.0. Queda por documentar de qué aparato salió.
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/5c9f8a84-4a6c-460a-8952-17d82acb2a62" />
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/54675f1a-8454-4be8-b125-26d9f58b6590" />
 
-Identificamos el TM1628A de Titan Micro por la inscripción del chip de 28 patas. Seguimos las pistas del reverso y probamos el panel con Arduino, sin bibliotecas externas. El TM1628A refresca el display y escanea las teclas. El Arduino consulta los botones por DIO y decide qué hacer con cada pulsación.
+
+He recuperado esta placa para reutilizarla como panel para una incubadora casera. Tiene tres dígitos de siete segmentos con puntos decimales, cuatro LED rojos y cuatro pulsadores. La placa lleva las inscripciones XIAO-DYJ_003 y 20171020 V1.0. Queda por documentar de qué aparato salió.
+
+he identificado el TM1628A de Titan Micro por la inscripción del chip de 28 patas. 
+
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/2e142d01-ae48-4d3d-9712-c951edbdd728" />
+
+Seguimos las pistas del reverso y probamos el panel con Arduino, sin bibliotecas externas. El TM1628A refresca el display y escanea las teclas. El Arduino consulta los botones por DIO y decide qué hacer con cada pulsación.
+
 
 Conexión probada con Arduino de 5 V
+<img width="1340" height="1210" alt="image" src="https://github.com/user-attachments/assets/e6e8a2d1-1628-48d3-9bf9-241f3db4641e" />
 
 Mirando el frente, con el conector blanco abajo a la izquierda y los cables saliendo hacia la izquierda, contá desde el botón K3 hacia el borde inferior.
 
