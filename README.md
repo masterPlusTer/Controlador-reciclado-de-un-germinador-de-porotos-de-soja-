@@ -62,7 +62,7 @@ Para leer las teclas enviamos `0x42` y recibimos cinco bytes. Los índices empie
 ## sobre el germinador
 
 
-Este aparato ha sigo muy popular hace algunos años, por lo cual no serìa raro encontrarlo por ahi en algùn local de venta de segunda mano similar, y ahora ya sabemos que cuenta con un controlador con display y botones perfectamente funcional y facil de adaptar a cualquier proyecto de electronica. 
+Este aparato ha sigo muy popular hace algunos años, por lo cual no serìa raro encontrarlo por ahi en algùn local de venta de segunda mano o similar, y ahora ya sabemos que cuenta con un controlador con display y botones perfectamente funcional y facil de adaptar a cualquier proyecto de electronica. 
 
 
 
