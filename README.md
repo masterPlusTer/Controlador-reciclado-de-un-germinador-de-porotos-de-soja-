@@ -12,13 +12,13 @@ Estaba tirado en casa y me dio por abrirlo a ver si se podia recuperar algo
 <img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/54675f1a-8454-4be8-b125-26d9f58b6590" />
 
 
-He recuperado esta placa para reutilizarla como panel para una incubadora casera. Tiene tres dígitos de siete segmentos con puntos decimales, cuatro LED rojos y cuatro pulsadores. La placa lleva las inscripciones XIAO-DYJ_003 y 20171020 V1.0. Queda por documentar de qué aparato salió.
+He recuperado esta placa para reutilizarla como panel para una incubadora casera. Tiene tres dígitos de siete segmentos con puntos decimales, cuatro LED rojos y cuatro pulsadores. La placa lleva las inscripciones XIAO-DYJ_003 y 20171020 V1.0.
 
 he identificado el TM1628A de Titan Micro por la inscripción del chip de 28 patas. 
 
 <img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/2e142d01-ae48-4d3d-9712-c951edbdd728" />
 
-Seguimos las pistas del reverso y probamos el panel con Arduino, sin bibliotecas externas. El TM1628A refresca el display y escanea las teclas. El Arduino consulta los botones por DIO y decide qué hacer con cada pulsación.
+Con ayuda de chatgpt seguimos las pistas del reverso y probamos el panel con Arduino, sin bibliotecas externas. El TM1628A refresca el display y escanea las teclas. El Arduino consulta los botones por DIO y decide qué hacer con cada pulsación.
 
 
 ## Conexión probada con Arduino de 5 V
